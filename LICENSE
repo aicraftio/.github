@@ -1,0 +1,69 @@
+AICraft Commercial Licence
+
+Copyright (c) 2026 AICraft. All rights reserved.
+
+This repository and everything in it, including source code, object code,
+models, data, configuration, designs and documentation (the "Software"), is
+proprietary to AICraft and is confidential. The Software is not open source.
+
+1. No licence without a written agreement
+
+   No right to use, copy, modify, merge, publish, distribute, sublicense, sell,
+   host, or make derivative works of the Software is granted by this file or by
+   access to this repository. Such rights are granted only by a separate
+   written commercial agreement signed by AICraft (an "Agreement"), and only to
+   the extent that Agreement states.
+
+2. Permitted use
+
+   A person or organisation holding a valid Agreement may use the Software only
+   as that Agreement allows. Where this file and an Agreement differ, the
+   Agreement prevails.
+
+3. Restrictions
+
+   Except as an Agreement expressly allows, you must not:
+   (a) copy, modify, translate or make derivative works of the Software;
+   (b) distribute, publish, sublicense, lease, lend, sell or otherwise make the
+       Software available to any third party;
+   (c) reverse engineer, decompile or disassemble the Software, except where
+       the law does not allow this restriction;
+   (d) use the Software to build or train a competing product or service;
+   (e) remove or change any proprietary notice in the Software.
+
+4. Ownership
+
+   AICraft keeps all right, title and interest in the Software, including all
+   intellectual property rights. Nothing here transfers ownership. Feedback and
+   contributions given to AICraft may be used by AICraft without restriction.
+
+5. Confidentiality
+
+   The Software is confidential information of AICraft. You must keep it
+   confidential and protect it with at least reasonable care.
+
+6. Third-party components
+
+   The Software may include or depend on third-party components. Those
+   components stay under their own licences, and any third-party licence or
+   notice file in this repository applies only to the component it names.
+
+7. No warranty
+
+   Unless an Agreement says otherwise, the Software is provided "as is",
+   without warranty of any kind, express or implied, including warranties of
+   merchantability, fitness for a particular purpose and non-infringement.
+
+8. Limitation of liability
+
+   To the fullest extent the law allows, and unless an Agreement says
+   otherwise, AICraft is not liable for any claim, damages or other liability
+   arising from the Software or its use.
+
+9. Termination
+
+   Any use outside an Agreement is unauthorised and ends any rights you may
+   have. On termination you must stop using the Software and destroy all
+   copies in your possession.
+
+For licensing enquiries, contact AICraft.
